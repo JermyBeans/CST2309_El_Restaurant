@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Resturanto</title>
+<body>
+
+    <html lang = "en">
+        <head>
+            <meta charset = "UTF-8">
+            <meta http-equiv = "X-UA-Compatible" content = "IE-edge">
+            <meta name = "viewport" content = "width=device=width, intial-scale=1.0">
+            <title> El Resturant - Home </title>
+            <style> 
+                body {
+                    font-family: Arial, Helvetica, sans-serif;
+                    background-color: white;  
+                    color: black;         
+                    margin: 0;
+                    padding: 0;         
+                }
+
+                #container {
+                    width: 900px;
+                    margin: 20px auto;
+                    background-color: white;
+                    border: 1px solid #ddd;
+                }
+
+                header {
+                    background-color: black;
+                    color: white;
+                    padding: 25px;
+                    text-align: center;
+                }
+
+                header h1 {
+                    margin: 0;
+                    font-size: 32px;
+                }
+
+                header p {
+                    margin: 5px 0 0 0;
+                    font-style: italic;
+                }
+
+                nav {
+                    background-color: #222;
+                    padding: 10px;
+                    text-align: center;
+                }
+
+                nav a {
+                    color: white;
+                    text-decoration: none;
+                    margin: 0 15px;
+                    font-weight: bold;
+                }
+
+                nav a:hover {
+                    text-decoration: underline;
+                }
+
+                #banner {
+                    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAe5tAYHM_V7kEfP0WZykRNLFpkPts4Qz2De6nNS0xsQ&s=10');
+                    background-size: cover;
+                    background-position: center;
+                    color: white;
+                    padding: 60px 30px;
+                    text-align: center;
+                }
+
+                #banner h2 {
+                    margin-top: 0;
+                }
+
+                .section {
+                    padding: 20px 30px;
+                    border-bottom: 1px solid #eee;
+                }
+
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    margin-top: 10px;
+                }
+
+                th, td {
+                    border: 1px solid grey;
+                    padding: 10px;
+                    text-align: left;
+                }
+
+                th {
+                    background-color: #f4f4f4;
+                }
+
+                .form-group {
+                    margin-bottom: 12px;
+                }
+
+                label {
+                    display: inline-block;
+                    width: 120px;
+                    font-weight: bold;
+                }
+
+                input[type = "text"],
+                input[type = "date"],
+                select {
+                    padding: 6px;
+                    width: 220px;
+                    border: 1px solid #ccc;
+                }
+
+                input [type = "submit"] {
+                    background-color: black;
+                    color: white;
+                    padding: 8px 16px;
+                    border: none;
+                    cursor: pointer;
+                    font-weight: bold;
+                }
+
+                footer {
+                    background-color: black;
+                    color: white;
+                    text-align: center;
+                    padding: 15px;
+                    font-size: 13px;
+                }
+            </style>
+        </head>
+
+        <body>
+            <div id = "container">
+                <header>
+                    <h1> 
+                        El Resturant 
+                    </h1>
+                    <p>
+                        fresh ingredients and great customer service!
+                    </p>
+                </header>
+
+                <nav>
+
+                    <a href = "homepage.html#home"> Home </a>
+                    <a href = "homepage.html#menu"> Menu </a>
+                    <a href = "homepage.html#Order"> Order </a>
+                    <a href = "Contact.html#contact"> Contact </a>
+                    <a href = "homepage.html#about"> About Us </a>
+
+                </nav>
+
+                <div id = "banner">
+                    <h2> Contact Us </h2>
+                    <p> We would like to hear from you! </p>
+                </div>
+
+                <div class = "section">
+                    <h2> Send Us a Message </h2>
+                    <form action = "#" method = "post">
+                        <div class = "form group">
+                            <label for = "name"> Name </label>
+                            <input type = "text" id = "name" name = "name" required>
+                        </div>
+
+                        <div class = "form group">
+                            <label for = "email"> Email: </label>
+                            <input type = "email" id = "email" name = "email" required>
+                        </div>
+
+                        <div class = "form-group">
+                            <label for = "subject"> Subject: </label>
+                            <select id = "subject" name = "subject">
+                                <option value = "general"> General Question </option>
+                                <option value = "catering"> Catering Inquiry </option>
+                                <option value = "feedback"> Feedback </option>
+                            </select>
+                        </div>
+
+                        <input type = "submit" value = "Send Message">
+
+                    </form>
+                </div>
+
+                <div class = "section">
+                    <h2> Location &amp; Hours </h2>
+                    <p><strong>Address: </strong> 555 Jaystreet Metrotech, Brooklyn, New York, USA </p>
+                    <p><strong>Phone: </strong> (555)-555-5555 </p>
+                    <p><strong>Email: </strong> contactus@elresturant.com </p>
+                    <p><strong>Hours: </strong> Mon-Sat: 11:00 AM - 10:00 PM </p>
+                </div>
+
+                <footer>
+                    <p> &copy; 2026 El Resturant. All rights reserved </p>
+                </footer>
+
+            </div>
+        </body>
+    </html>

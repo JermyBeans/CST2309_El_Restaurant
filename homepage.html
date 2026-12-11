@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>El Resturanto</title>
+    <title>El Resturant</title>
 <body>
 
     <!--
     Requirements
-        Home/Landing Page(index.html)
-        Menu/Order/Servuce Page ( Order.html)
-        Contact Page ( Contact.html)
+        Home/Landing Page(index.html) - Completed 
+        Menu/Order/Service Page ( Order.html) - Semi Completed
+        Contact Page ( Contact.html) - Completed 
         History & PurposePage (About.html)
 
         Tracking page to document each course chapter as you used it
@@ -23,6 +23,10 @@
         Example 
          
         Chap 1 | Paragraphs & Text strcuture | All Webpages
+
+        Added the homepage and Contact page Lmk if you like the layout.
+        You could always change the menu and layout if you'd like. 
+         - Sam to Jerm 
 
     -->
 
@@ -83,11 +87,14 @@
                 }
 
                 #banner {
-                    background-color: blue;
+                    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAe5tAYHM_V7kEfP0WZykRNLFpkPts4Qz2De6nNS0xsQ&s=10');
+                    background-size: cover;
+                    background-position: center;
                     color: white;
-                    padding: 30px;
+                    padding: 60px 30px;
                     text-align: center;
                 }
+
 
                 #banner h2 {
                     margin-top: 0;
@@ -155,7 +162,7 @@
             <div id = "container">
                 <header>
                     <h1>
-                        El Resturant 
+                        El Resturant
                     </h1>
                     <p>
                         Fresh Ingredients and great customer service!
@@ -163,14 +170,15 @@
                 </header>
 
                 <nav>
-                    <a href = "#home"> Home </a>
-                    <a href = "#menu"> Menu </a>
-                    <a href = "#reservations"> Reservation </a>
-                    <a href = "#contact"> Contact </a>
+                    <a href = "hompage.html#home"> Home </a>
+                    <a href = "homepage.html#menu"> Menu </a>
+                    <a href = "homepage.html#order"> Order </a>
+                    <a href = "Contact.html#contact"> Contact </a>
+                    <a href = "homepage.html#about"> About Us </a>
                 </nav>
 
                 <div id = "banner">
-                    <h2> Welcome to El resturant </h2>
+                    <h2> Welcome to El <Ruby></Ruby> Resturant </h2>
                     <p> Join us for dinner tonight! </p>
                 </div>
 
@@ -184,7 +192,7 @@
                                 <th> Price </th>
                             </tr>
                         </thead>
-                    
+
                         <tbody>
 
                             <tr>
