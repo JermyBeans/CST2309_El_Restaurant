@@ -1,0 +1,313 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>El Restaurant - Menu & Order</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: white;
+            color: black;
+            margin: 0;
+            padding: 0;
+        }
+
+        #container {
+            width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            border: 1px solid #ddd;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            margin: 5px 0 0 0;
+            font-style: italic;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        #banner {
+            background-color: #333;
+            color: white;
+            padding: 45px 30px;
+            text-align: center;
+        }
+
+        #banner h2 {
+            margin-top: 0;
+        }
+
+        .section {
+            padding: 20px 30px;
+            border-bottom: 1px solid #eee;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid grey;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: inline-block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select,
+        textarea {
+            padding: 8px;
+            width: 250px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"] {
+            background-color: black;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="container">
+
+        <header>
+            <h1>El Restaurant</h1>
+            <p>Fresh Ingredients and Great Customer Service!</p>
+        </header>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="order.html">Menu / Order</a>
+            <a href="contact.html">Contact</a>
+            <a href="about.html">About Us</a>
+        </nav>
+
+        <div id="banner">
+            <h2>Our Menu</h2>
+            <p>Fresh food, great flavors, and something for everyone!</p>
+        </div>
+
+        <div class="section" id="menu">
+            <h2>Pizza</h2>
+
+            <table>
+                <tr>
+                    <th>Dish</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Pepperoni Pizza</td>
+                    <td>Classic pizza topped with pepperoni and cheese.</td>
+                    <td>$12.99</td>
+                </tr>
+
+                <tr>
+                    <td>Extra Cheese Pizza</td>
+                    <td>Pizza covered with melted mozzarella cheese.</td>
+                    <td>$11.99</td>
+                </tr>
+
+                <tr>
+                    <td>Sausage Pizza</td>
+                    <td>Pizza topped with seasoned Italian sausage.</td>
+                    <td>$12.99</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Appetizers & Sides</h2>
+
+            <table>
+                <tr>
+                    <th>Dish</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Seasoned Fries</td>
+                    <td>Crispy potatoes covered with house seasoning.</td>
+                    <td>$7.00</td>
+                </tr>
+
+                <tr>
+                    <td>Mozzarella Sticks</td>
+                    <td>Crispy breaded mozzarella served with marinara sauce.</td>
+                    <td>$6.00</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Pasta</h2>
+
+            <table>
+                <tr>
+                    <th>Dish</th>
+                    <th>Description</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Lasagna</td>
+                    <td>Layers of pasta, cheese, and seasoned meat.</td>
+                    <td>$15.00</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section" id="order">
+            <h2>Place Your Order</h2>
+
+            <p>Please complete the form below to select your food.</p>
+
+            <form action="#" method="post">
+
+                <div class="form-group">
+                    <label for="customer">Customer Name:</label>
+                    <br>
+                    <input type="text" id="customer" name="customer"
+                    placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label>Choose Your Pizza:</label>
+                    <br>
+
+                    <input type="radio" name="pizza" value="pepperoni">
+                    Pepperoni
+
+                    <br>
+
+                    <input type="radio" name="pizza" value="cheese">
+                    Extra Cheese
+
+                    <br>
+
+                    <input type="radio" name="pizza" value="sausage">
+                    Sausage
+                </div>
+
+                <div class="form-group">
+                    <label>Additional Items:</label>
+                    <br>
+
+                    <input type="checkbox" name="extras" value="fries">
+                    Seasoned Fries
+
+                    <br>
+
+                    <input type="checkbox" name="extras" value="mozzarella">
+                    Mozzarella Sticks
+
+                    <br>
+
+                    <input type="checkbox" name="extras" value="lasagna">
+                    Lasagna
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">Number of Pizzas:</label>
+                    <br>
+
+                    <input type="number" id="quantity"
+                    name="quantity" min="1" max="10" value="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="order-type">Order Type:</label>
+                    <br>
+
+                    <select id="order-type" name="order-type">
+                        <option value="pickup">Pickup</option>
+                        <option value="dine-in">Dine In</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="instructions">Special Instructions:</label>
+                    <br>
+
+                    <textarea id="instructions" name="instructions"
+                    rows="4" cols="35"
+                    placeholder="Any special requests?"></textarea>
+                </div>
+
+                <input type="submit" value="Submit Order">
+
+            </form>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 El Restaurant. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
